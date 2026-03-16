@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+/* FONDO GENERAL */
+
+body{
+background:#8DBCE0;
+color:#0f355e;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:#2E65E8;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo img{
+height:60px;
+}
+
+/* MENU */
+
+nav ul{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+opacity:0.8;
+}
+
+.menu-toggle{
+display:none;
+font-size:26px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+padding:90px 20px;
+text-align:center;
+background:#8DBCE0;
+color:white;
+}
+
+.hero h1{
+font-size:46px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+/* SECCIONES */
+
+section{
+padding:70px 20px;
+display:flex;
+justify-content:center;
+background:#8DBCE0;
+}
+
+.container{
+max-width:1000px;
+width:100%;
+display:flex;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+/* TARJETAS */
+
+.card{
+background:white;
+padding:35px;
+border-radius:15px;
+max-width:850px;
+width:100%;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* PERSONAJE */
+
+.personaje img{
+max-width:250px;
+width:100%;
+}
+
+/* PASOS */
+
+.paso{
+display:flex;
+align-items:center;
+gap:25px;
+background:#f4f9ff;
+padding:20px;
+border-radius:12px;
+margin-top:20px;
+}
+
+.paso img{
+width:150px;
+border-radius:10px;
+}
+
+.paso-texto{
+flex:1;
+}
+
+.paso h3{
+margin-bottom:8px;
+color:#0f355e;
+}
+
+.paso ul{
+margin-left:20px;
+margin-top:8px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#2E65E8;
+color:white;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+nav ul{
+position:absolute;
+top:70px;
+right:0;
+background:#2E65E8;
+flex-direction:column;
+width:200px;
+text-align:center;
+display:none;
+padding:20px 0;
+}
+
+nav ul.show{
+display:flex;
+}
+
+.menu-toggle{
+display:block;
+}
+
+.paso{
+flex-direction:column;
+text-align:center;
+}
+
+.paso img{
+width:100%;
+max-width:250px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo-removebg-preview.png" alt="Logo">
+</div>
+
+<nav>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<ul id="menu">
+<li><a href="#sobre">Sobre Nosotros</a></li>
+<li><a href="#instrucciones">Instrucciones</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<div class="hero">
+<h1>Craft</h1>
+<p>Donde la ingeniería se convierte en energía</p>
+</div>
+
+<section id="sobre">
+
+<div class="container">
+
+<div class="card">
+<p>¡Hola! Soy Arquímides y estoy aquí para ayudarte a armar el juego que adquiriste. Te guiaré paso a paso para que disfrutes la experiencia mientras aprendes.</p>
+</div>
+
+<div class="personaje">
+<img src="arquimides-removebg-preview.png">
+</div>
+
+</div>
+
+</section>
+
+<section id="instrucciones">
+
+<div class="container">
+
+<div class="card">
+
+<h2>Instrucciones</h2>
+
+<div class="paso">
+<div class="paso-texto">
+<h3>🔧 Paso 1: Abrir la caja</h3>
+<p>Abra la caja del juego con cuidado y coloque todas las piezas sobre una mesa.</p>
+</div>
+<img src="paso1.jpg">
+</div>
+
+<div class="paso">
+<div class="paso-texto">
+<h3>🧩 Paso 2: Sacar e identificar los elementos</h3>
+<p>Revise que estén todas las piezas del kit:</p>
+
+<ul>
+<li>Tornillo de Arquímedes</li>
+<li>Tubo o canal</li>
+<li>Base o soporte</li>
+<li>Eje central</li>
+<li>Manivela</li>
+<li>Poleas</li>
+<li>Correa o banda</li>
+<li>Rodamientos</li>
+<li>Tornillos y tuercas</li>
+</ul>
+
+</div>
+<img src="paso2.jpg">
+</div>
+
+<div class="paso">
+<div class="paso-texto">
+<h3>💧 Paso 3: Encontrar una fuente de agua</h3>
+<p>Busque un recipiente o fuente de agua donde colocar el tornillo.</p>
+</div>
+<img src="paso3.jpg">
+</div>
+
+<div class="paso">
+<div class="paso-texto">
+<h3>⚙️ Paso 4: Montar el tornillo de Arquímedes</h3>
+<p>Inserte el tornillo dentro del tubo o canal y coloque el eje central.</p>
+</div>
+<img src="paso4.jpg">
+</div>
+
+<div class="paso">
+<div class="paso-texto">
+<h3>🔩 Paso 5: Fijar el soporte</h3>
+<p>Coloque el sistema sobre la base y asegúrelo con tornillos.</p>
+</div>
+<img src="paso5.jpg">
+</div>
+
+<div class="paso">
+<div class="paso-texto">
+<h3>🔄 Paso 6: Instalar el sistema de movimiento</h3>
+<p>Coloque las poleas y conecte la banda o correa.</p>
+</div>
+<img src="paso6.jpg">
+</div>
+
+<div class="paso">
+<div class="paso-texto">
+<h3>🚰 Paso 7: Probar el funcionamiento</h3>
+<p>Gire la manivela y observe cómo el tornillo eleva el agua.</p>
+</div>
+<img src="paso7.jpg">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Tech - Todos los derechos reservados
+</footer>
+
+<script>
+
+function toggleMenu(){
+document.getElementById("menu").classList.toggle("show");
+}
+
+</script>
+
+</body>
+</html>
